@@ -1,0 +1,6 @@
+*.bak
+*.tmp
+*.env
+state.json
+config.json
+.DS_Store
